@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f8f3">
+<title>Study Hub · 2028 考研英语一</title>
+<style>
+:root{--bg:#f4f8f3;--paper:#fff;--ink:#244638;--muted:#789084;--green:#4f9874;--mint:#e3f1e7;--line:#e5eee6;--blue:#e9f1f7;--gold:#f8f0dc;--shadow:0 10px 30px rgba(49,91,67,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer}.app{max-width:1200px;margin:auto;padding:24px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.brand{display:flex;gap:12px;align-items:center}.logo{width:44px;height:44px;border-radius:15px;background:#dcefe2;display:grid;place-items:center;font-size:23px}.brand b{display:block;font-size:18px}.brand small,.muted{color:var(--muted)}.pill{background:var(--mint);color:#397858;border-radius:99px;padding:5px 12px;font-size:12px}
+.layout{display:grid;grid-template-columns:220px 1fr;gap:22px}.side,.card,.hero{background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}.side{padding:14px;height:max-content;position:sticky;top:16px}.navlabel{font-size:11px;color:#9aaa9e;padding:10px 12px 6px}.nav{display:flex;gap:8px;align-items:center;width:100%;border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:12px;color:#607c6c;margin:2px 0}.nav:hover,.nav.active{background:var(--mint);color:#286447;font-weight:650}.main{min-width:0}.hero{padding:26px 28px;margin-bottom:18px;background:linear-gradient(120deg,#fff 45%,#edf7ef)}.hero h1{font-size:clamp(24px,4vw,34px);margin:0 0 5px;letter-spacing:-.5px}.hero p{margin:0;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.stat{background:#ffffffc9;border:1px solid #e8f0e8;border-radius:15px;padding:12px 15px}.stat small{display:block;color:var(--muted)}.stat strong{font-size:24px;color:var(--green)}.content{display:grid;gap:16px}.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}.card{padding:20px}.card h2{font-size:18px;margin:0 0 14px}.card h3{font-size:15px;margin:0 0 8px}.task{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #eff3ef}.task:last-child{border:0}.task input{accent-color:var(--green);width:17px;height:17px}.task.done span{text-decoration:line-through;color:#9aaa9e}.progress{height:8px;background:#edf3ed;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:#79b592;border-radius:99px;transition:width .2s}.barrow{display:flex;justify-content:space-between;font-size:13px;margin:12px 0 5px}.score{font-size:32px;color:var(--green);font-weight:750}.notice{background:#edf6ef;border-radius:15px;padding:15px;color:#557564}.section-head{display:flex;align-items:center;justify-content:space-between;margin:2px 0 14px}.section-head h2{margin:0;font-size:22px}.tag{font-size:11px;border-radius:99px;background:#eef5ef;padding:4px 9px;color:#56816a}.word{padding:14px 0;border-bottom:1px solid var(--line)}.word:last-child{border:0}.word b{font-size:16px}.word p{margin:4px 0;color:var(--muted)}.question{padding:16px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.opts{display:grid;gap:8px;margin-top:12px}.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);border-radius:11px;padding:9px 11px;cursor:pointer}.opt:has(input:checked){background:#eff7f0;border-color:#9bc7a8}.opt input{accent-color:var(--green);margin-top:5px}.btn{border:0;background:var(--green);color:white;border-radius:12px;padding:10px 16px;font-weight:650}.btn:disabled{opacity:.45;cursor:not-allowed}.btn.secondary{background:#edf5ef;color:#427456}.result{margin-top:14px;padding:14px;border-radius:13px;background:#eff7f0}.small{font-size:12px;color:var(--muted)}.targetrow{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}textarea{width:100%;min-height:100px;border:1px solid var(--line);border-radius:12px;padding:12px;resize:vertical;background:#fcfefc;color:var(--ink)}.footer{text-align:center;color:#9aaa9e;font-size:12px;padding:24px 0 8px}
+@media(max-width:780px){.app{padding:14px}.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:5px;padding:8px}.navlabel{display:none}.nav{white-space:nowrap;width:auto;padding:9px 12px}.grid2{grid-template-columns:1fr}.hero{padding:21px}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><div class="brand"><div class="logo">🌱</div><div><b>Study Hub</b><small>2028 考研英语一 · Personal Study Space</small></div></div><span class="pill">备考进行中</span></header>
+<div class="layout">
+<aside class="side" id="nav">
+<div class="navlabel">学习空间</div>
+<button class="nav active" data-page="home">⌂　总控台</button>
+<button class="nav" data-page="vocab">▤　核心词汇</button>
+<button class="nav" data-page="reading">◉　阅读训练</button>
+<button class="nav" data-page="grammar">文　语法专项</button>
+<button class="nav" data-page="sentence">↳　长难句</button>
+<button class="nav" data-page="writing">✎　写作训练</button>
+<button class="nav" data-page="translation">⇄　翻译与新题型</button>
+<button class="nav" data-page="mock">▣　真题模拟</button>
+<button class="nav" data-page="data">▥　学习数据</button>
+</aside>
+<main class="main">
+<section class="hero"><h1>一步一步，向 80+ 前进。</h1><p>把每天的努力，变成看得见的进步。</p><div class="stats"><div class="stat"><small>目标分数</small><strong>80+</strong></div><div class="stat"><small>每日学习</small><strong>120 分钟</strong></div><div class="stat"><small>考试年份</small><strong>2028</strong></div></div></section>
+<div id="page"></div>
+<div class="footer">STUDY HUB · KEEP GROWING 🌱</div>
+</main></div></div>
+<script>
+const tasks=['核心词汇复习 · 25 分钟','考研阅读精读 · 1 篇','语法专项训练 · 30 分钟','长难句分析 · 5 句','错题回顾 · 10 分钟'];
+const questions=[
+['Not until the results were published ______ the public understand the significance of the discovery.',['the public did','did the public','the public had','had the public'],1,'Not until 位于句首时，主句需要部分倒装：did + 主语 + 动词原形。'],
+['It is important that every student ______ aware of the examination requirements.',['is','was','be','will be'],2,'It is important that... 属于虚拟语气，that 从句谓语用动词原形 be。'],
+['The degree ______ individuals trust online information varies considerably.',['which','that','what','to which'],3,'the degree to which 表示“……的程度”，to which 引导定语从句。'],
+['______ by the unexpected results, the researchers decided to repeat the experiment.',['Surprising','Surprised','Having surprised','To surprise'],1,'研究人员是受到结果影响的一方，使用过去分词 Surprised 作状语。'],
+['The more carefully the evidence is examined, ______ the conclusion becomes.',['more reliable','the more reliable','the most reliable','most reliable'],1,'the more..., the more... 是固定比较结构。']
+];
+let state=JSON.parse(localStorage.getItem('studyHub2028')||'{}');
+state.tasks ||= {}; state.answers ||= {}; state.notes ||= '';
+const save=()=>localStorage.setItem('studyHub2028',JSON.stringify(state));
+const page=document.getElementById('page');
+function card(title,body){return `<section class="card"><h2>${title}</h2>${body}</section>`}
+function render(name='home'){
+ document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.page===name));
+ if(name==='home'){
+ let count=tasks.filter((_,i)=>state.tasks[i]).length;
+ page.innerHTML=`<div class="content"><div class="grid2">${card('今日学习计划',`<div class="barrow"><span>完成进度</span><b>${count}/5</b></div><div class="progress"><i style="width:${count*20}%"></i></div>${tasks.map((t,i)=>`<label class="task ${state.tasks[i]?'done':''}"><input type="checkbox" data-task="${i}" ${state.tasks[i]?'checked':''}><span>${t}</span></label>`).join('')}`)}${card('初次能力诊断',`<div class="score">64.7 <span class="small">/ 100</span></div><p class="small">18 / 30 题正确 · 用时 50 分钟</p>${[['词汇','5/10',50],['语法','2/6',33.3],['长难句','4/4',100],['阅读','7/10',70]].map(x=>`<div class="barrow"><span>${x[0]}</span><b>${x[1]}</b></div><div class="progress"><i style="width:${x[2]}%"></i></div>`).join('')}`)}</div>${card('本阶段学习建议',`<div class="notice"><b>优先提升：语法与词汇</b><br>语法是目前最需要补强的部分；长难句理解表现较好。阅读主旨题和细节定位也值得继续练习。</div><p class="small">诊断卷为自编练习，不能直接换算为正式考研英语成绩。</p>`)}</div>`;
+ }else if(name==='vocab'){
+ page.innerHTML=`<div class="section-head"><h2>核心词汇库</h2><span class="tag">诊断错题词汇</span></div>${card('语境辨析 · 高频易混词',[
+ ['feasibility','可行性','the feasibility of the plan','区别 flexibility（灵活性）'],
+ ['coincide with','与……一致；同时发生','The results coincide with our expectations.','注意固定搭配'],
+ ['rigorous','严谨的；严格的','a rigorous analysis','区别 superficial（肤浅的）'],
+ ['implications','影响；意义；可能的后果','the implications of this policy','注意抽象语境'],
+ ['appreciate','理解；认识到','We appreciate the difficulty of the task.','不总是表示“欣赏”']
+ ].map(w=>`<div class="word"><b>${w[0]}</b><span class="tag">${w[1]}</span><p><i>${w[2]}</i></p><span class="small">${w[3]}</span></div>`).join(''))}`;
+ }else if(name==='reading'){
+ page.innerHTML=`<div class="section-head"><h2>阅读理解训练营</h2><span class="tag">目标 34 / 40</span></div><div class="grid2">${card('阅读解题流程',`<ol><li>先读题干，识别题目类型。</li><li>定位原文对应段落和句子。</li><li>辨认转折、因果、让步等逻辑关系。</li><li>排除偷换概念、过度推断和以偏概全。</li></ol>`)}${card('个人错题提醒',`<p>• 主旨题：不要把局部例子当作全文中心。</p><p>• 细节题：留意题干限定条件，精确匹配原文。</p><p>• 主旨判断：区分文章主题与作者讨论的具体困难。</p>`)}</div>`;
+ }else if(name==='grammar'){
+ page.innerHTML=`<div class="section-head"><h2>Grammar Bootcamp</h2><span class="tag">专项测试 01 · 5 题</span></div><section class="card"><p class="muted">覆盖倒装、虚拟语气、定语从句、分词作状语和比较结构。选择答案后提交查看解析。</p>${questions.map((q,i)=>`<div class="question"><b>第 ${i+1} 题</b><p>${q[0]}</p><div class="opts">${q[1].map((o,j)=>`<label class="opt"><input type="radio" name="q${i}" value="${j}" ${state.answers[i]==j?'checked':''}><span>${'ABCD'[j]}. ${o}</span></label>`).join('')}</div><div id="why${i}"></div></div>`).join('')}<button class="btn" id="submitQuiz">提交测试并查看解析</button><div id="quizResult"></div></section>`;
+ document.querySelectorAll('input[type=radio]').forEach(el=>el.addEventListener('change',e=>{state.answers[e.target.name.slice(1)]=Number(e.target.value);save()}));
+ document.getElementById('submitQuiz').onclick=()=>{let score=0;questions.forEach((q,i)=>{if(state.answers[i]===q[2])score++;document.getElementById('why'+i).innerHTML=`<div class="result"><b>${state.answers[i]===q[2]?'✓ 回答正确':'正确答案：'+ 'ABCD'[q[2]]}</b><br><span class="small">${q[3]}</span></div>`});document.getElementById('quizResult').innerHTML=`<div class="result"><strong>本次得分：${score}/5</strong><p class="small">建议将错题对应知识点加入复习计划，隔天再测。</p></div>`};
+ }else if(name==='sentence'){
+ page.innerHTML=`<div class="section-head"><h2>长难句拆解训练</h2><span class="tag">初次诊断 4 / 4</span></div><div class="grid2">${card('推荐拆句步骤',`<ol><li>找谓语动词，确定主句。</li><li>找连接词，识别从句。</li><li>区分修饰成分与核心结构。</li><li>先直译结构，再调整中文语序。</li></ol>`)}${card('下一阶段重点',`增加真题中的多重从句、插入语和非谓语结构训练。保持结构分析优势，同时提升复杂句的翻译准确度。`)}</div>`;
+ }else if(name==='writing'){
+ page.innerHTML=`<div class="section-head"><h2>写作训练室</h2><span class="tag">目标 25 / 30</span></div><div class="grid2">${card('小作文 · 目标 8/10',`<p>建议信、道歉信、邀请信、通知等应用文。</p><p class="small">重点：格式、交际目的、语气与信息完整度。</p>`)}${card('大作文 · 目标 17/20',`<p>图画作文、图表作文、现象分析与论证表达。</p><p class="small">重点：审题、段落逻辑、论据展开和语言准确性。</p>`)}</div>${card('个人表达素材与复盘',`<textarea id="notes" placeholder="记录今天练习的好表达、常见错误或作文复盘……">${escapeHtml(state.notes)}</textarea><p><button class="btn secondary" id="saveNotes">保存笔记</button></p>`)}`;
+ document.getElementById('saveNotes').onclick=()=>{state.notes=document.getElementById('notes').value;save();alert('笔记已保存在本设备的浏览器中。')};
+ }else if(name==='translation'){
+ page.innerHTML=`<div class="section-head"><h2>翻译与新题型</h2></div><div class="grid2">${card('英译汉 · 目标 8/10',`<p>长句主干、从句关系、词义选择、中文表达自然度。</p><p class="small">练习时先划主干，再处理修饰和逻辑关系。</p>`)}${card('新题型 · 目标 8/10',`<p>七选五、段落排序、标题匹配。</p><p class="small">重点训练代词指代、逻辑衔接、段落主旨和篇章结构。</p>`)}</div>`;
+ }else if(name==='mock'){
+ page.innerHTML=`<div class="section-head"><h2>真题模拟考场</h2><span class="tag">训练目标分配</span></div>${card('英语一目标分配',`<div class="targetrow"><span>完形填空</span><b>7 / 10</b></div><div class="targetrow"><span>阅读理解</span><b>34 / 40</b></div><div class="targetrow"><span>新题型</span><b>8 / 10</b></div><div class="targetrow"><span>翻译</span><b>8 / 10</b></div><div class="targetrow"><span>小作文</span><b>8 / 10</b></div><div class="targetrow"><span>大作文</span><b>17 / 20</b></div><h2 style="margin-top:16px;color:#4f9874">总目标：82 / 100</h2><p class="small">这是训练目标分配，不代表实际预测分数。建议按阶段使用真题，记录正确率、耗时和错因。</p>`)}`;
+ }else if(name==='data'){
+ page.innerHTML=`<div class="section-head"><h2>学习数据中心</h2><span class="tag">初次诊断档案</span></div><div class="grid2">${card('能力诊断',`<div class="score">64.7 / 100</div><p class="small">18/30 题正确 · 用时 50 分钟</p><p>词汇：5/10　语法：2/6</p><p>长难句：4/4　阅读：7/10</p>`)}${card('四周专项提升路线',`<b>第 1 周 · 语法重建</b><p class="small">倒装、虚拟语气、定语从句、非谓语。</p><b>第 2 周 · 词汇精细化</b><p class="small">熟词僻义、固定搭配、抽象词汇辨析。</p><b>第 3 周 · 阅读突破</b><p class="small">主旨题、细节题、推理题与定位。</p><b>第 4 周 · 综合检测</b><p class="small">阅读、翻译、新题型和写作综合训练。</p>`)}</div>`;
+ }
+ document.querySelectorAll('[data-task]').forEach(el=>el.addEventListener('change',e=>{state.tasks[e.target.dataset.task]=e.target.checked;save();render('home')}));
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)render(b.dataset.page)});
+render();
+</script>
+</body></html>
